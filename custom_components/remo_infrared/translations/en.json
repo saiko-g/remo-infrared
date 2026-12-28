@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add a Nature Remo",
+        "description": "Setup only reads from the Remo; it sends no infrared. Give the Remo a fixed IP address in your router.",
+        "data": { "name": "Name", "host": "IP address" }
+      },
+      "reconfigure": {
+        "title": "Change the IP address",
+        "data": { "host": "IP address" }
+      }
+    },
+    "error": { "cannot_connect": "No Nature Remo answered at that address." },
+    "abort": {
+      "already_configured": "This Remo is already set up.",
+      "reconfigure_successful": "The address was updated."
+    }
+  }
+}
